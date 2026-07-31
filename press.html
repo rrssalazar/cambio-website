@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en" data-dir="usd">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cambio — review guide and press kit</title>
+<meta name="description" content="Review guide, app details, and downloadable press assets for Cambio, a USD to MXN currency converter for iPhone.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#0A0E1C">
+<link rel="icon" href="assets/favicon.png" type="image/png">
+<link rel="preload" href="assets/fonts/alan-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/public-sans-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+
+<body>
+<div class="field" aria-hidden="true"></div>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav">
+  <div class="shell">
+    <div class="nav-inner glass">
+      <a class="brand" href="./"><img src="assets/icon.png" alt="" width="30" height="30"><span>Cambio</span></a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="./">Home</a>
+        <a href="privacy.html">Privacy</a>
+      </nav>
+      <a class="btn btn-ghost" href="mailto:hello@example.com">Email me</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" class="section" style="padding-top:clamp(28px,4vw,48px)">
+  <div class="shell doc">
+    <p class="eyebrow">Review guide</p>
+    <h1 style="margin:1rem 0 1.2rem">Cambio</h1>
+    <p class="lede">
+      A USD ⇄ MXN currency converter for iPhone. Built for people who cross between
+      dollars and pesos often enough that a general-purpose converter feels like
+      too many taps.
+    </p>
+
+    <div class="hero-cta" style="margin-top:1.6rem">
+      <a class="btn btn-primary" href="assets/cambio-press-kit.zip" download>Download press assets</a>
+      <a class="btn btn-ghost" href="#">App Store link</a>
+    </div>
+
+    <h2>At a glance</h2>
+    <dl>
+      <dt>Name</dt><dd>Cambio</dd>
+      <dt>Platform</dt><dd>iPhone, iOS 26 and later</dd>
+      <dt>Built with</dt><dd>SwiftUI, Liquid Glass first — see below</dd>
+      <dt>Category</dt><dd>Finance / Utilities</dd>
+      <dt>Price</dt><dd>Free, with an optional Pro upgrade: $1.99 per year or $7.99 once.</dd>
+      <dt>Developer</dt><dd>Roman Kalinin, Seattle</dd>
+      <dt>Contact</dt><dd><a href="mailto:hello@example.com">hello@example.com</a></dd>
+      <dt>Languages</dt><dd>English</dd>
+    </dl>
+
+    <h2>The pitch</h2>
+    <p>
+      Every converter on the App Store starts by asking which two of two hundred
+      currencies you meant. Cambio assumes it already knows. That one assumption
+      lets the whole app collapse into a single screen: dollars on top, pesos
+      underneath, both live, no swap button in between.
+    </p>
+    <p>
+      It's aimed at the people who make this conversion constantly and mostly in
+      their heads — travelers, people sending money home, anyone shopping across
+      the border, anyone reading a Mexican menu in dollars.
+    </p>
+
+    <h2>Liquid Glass first</h2>
+    <p>
+      Cambio is a Liquid Glass app from the ground up, not an older app with the
+      new material applied on top. It was designed and built against iOS 26's
+      design system from the first commit — there is no pre-Liquid-Glass version
+      of this app and no legacy layout being maintained alongside it.
+    </p>
+    <p>
+      In practice that means the material is doing structural work rather than
+      decoration. Panes of glass separate the converter, the quick amounts, and
+      the rate history, and they pick up the color of whatever is behind them —
+      which is why changing your primary currency visibly changes the whole app.
+      The dollar theme reads plum over navy; the peso theme reads teal over wine.
+      Controls are the concentric, capsule-shaped kind iOS 26 introduced, and the
+      widgets use the same material so the Home Screen and the app look continuous.
+    </p>
+    <p>
+      Everything is native SwiftUI. There is no web view, no cross-platform layer,
+      and no custom re-implementation of the system material.
+    </p>
+
+    <h2>Worth a mention in a review</h2>
+    <ul>
+      <li><b>It is Liquid Glass first.</b> Built against iOS 26's design system from the first commit, in native SwiftUI, with no legacy layout underneath it.</li>
+      <li><b>The app changes color with your currency.</b> Set pesos as your primary currency and the whole interface shifts from the plum-and-navy dollar theme to a teal-and-wine peso theme. It's the fastest way to know which direction you're reading.</li>
+      <li><b>Both directions are always on screen.</b> There's no swap toggle, because there's nothing to swap — type into either field and the other one follows.</li>
+      <li><b>The share sheet extension parses text, not just numbers.</b> Highlight a price on a listing or in a message, tap Share, and Cambio pulls the number out and returns both conversions inline.</li>
+      <li><b>Rate history goes to ten years.</b> Scrub the chart and the header rewrites itself to that date's rate and percentage change.</li>
+      <li><b>Quick amounts are yours.</b> The defaults are round numbers; Pro lets you replace them with the amounts you actually deal in.</li>
+      <li><b>Two widgets.</b> One shows the current rate, one shows your quick amounts already converted.</li>
+    </ul>
+
+    <h2>Feature list</h2>
+    <ul>
+      <li>Bidirectional USD ⇄ MXN conversion on a single screen</li>
+      <li>Daily-refreshed mid-market rate with a visible last-updated timestamp</li>
+      <li>Works offline using the last downloaded rate</li>
+      <li>Home Screen widgets: Exchange Rate and Quick Amounts</li>
+      <li>Rate history charts: 1 week, 1 month, 1 year, 5 years, 10 years</li>
+      <li>Rate alert notifications at a threshold you choose</li>
+      <li>Custom quick amounts</li>
+      <li>Convert Currency App Intent for Siri and Shortcuts</li>
+      <li>Action extension that converts a number from selected text in any app</li>
+      <li>Light, dark, and system appearance; optional sound effects</li>
+      <li>Native SwiftUI throughout, designed for iOS 26 Liquid Glass</li>
+    </ul>
+
+    <h2>Pricing detail</h2>
+    <ul>
+      <li>Conversion, the daily rate, and the default quick amounts are free forever.</li>
+      <li>Pro unlocks rate history, rate alerts, custom quick amounts, and the share sheet converter.</li>
+      <li>Pro is $1.99 per year or $7.99 as a one-time purchase. No ads, no account, no subscription required to use the app for its main purpose.</li>
+    </ul>
+
+    <h2 id="screens">Screenshots</h2>
+    <p>Every screen in the app. Tap any thumbnail for the full-resolution PNG (1206 × 2622, iPhone 17 Pro). The ZIP at the top of this page contains all of them plus the app icon.</p>
+
+      <div class="thumbs">
+      <a class="thumb" href="assets/press/home-usd@3x.png" aria-label="Cambio home screen with dollars as the primary currency — open full size">
+        <figure>
+          <div class="device device-sm"><div class="device-screen"><img src="assets/screenshots/home-usd.jpg" alt="Cambio home screen with dollars as the primary currency" loading="lazy"></div></div>
+          <figcaption>Dollars first</figcaption>
+        </figure>
+      </a>
+      <a class="thumb" href="assets/press/home-mxn@3x.png" aria-label="Cambio home screen with pesos as the primary currency — open full size">
+        <figure>
+          <div class="device device-sm"><div class="device-screen"><img src="assets/screenshots/home-mxn.jpg" alt="Cambio home screen with pesos as the primary currency" loading="lazy"></div></div>
+          <figcaption>Pesos first</figcaption>
+        </figure>
+      </a>
+      <a class="thumb" href="assets/press/converter@3x.png" aria-label="Entering an amount and seeing it converted instantly — open full size">
+        <figure>
+          <div class="device device-sm"><div class="device-screen"><img src="assets/screenshots/converter.jpg" alt="Entering an amount and seeing it converted instantly" loading="lazy"></div></div>
+          <figcaption>Converting</figcaption>
+        </figure>
+      </a>
+      <a class="thumb" href="assets/press/history@3x.png" aria-label="Five-year USD to MXN rate history chart — open full size">
+        <figure>
+          <div class="device device-sm"><div class="device-screen"><img src="assets/screenshots/history.jpg" alt="Five-year USD to MXN rate history chart" loading="lazy"></div></div>
+          <figcaption>Rate history</figcaption>
+        </figure>
+      </a>
+      <a class="thumb" href="assets/press/alerts@3x.png" aria-label="Setting a rate alert in Cambio settings — open full size">
+        <figure>
+          <div class="device device-sm"><div class="device-screen"><img src="assets/screenshots/alerts.jpg" alt="Setting a rate alert in Cambio settings" loading="lazy"></div></div>
+          <figcaption>Rate alerts</figcaption>
+        </figure>
+      </a>
+      <a class="thumb" href="assets/press/widget-rate@3x.png" aria-label="Adding the Cambio exchange rate widget — open full size">
+        <figure>
+          <div class="device device-sm"><div class="device-screen"><img src="assets/screenshots/widget-rate.jpg" alt="Adding the Cambio exchange rate widget" loading="lazy"></div></div>
+          <figcaption>Rate widget</figcaption>
+        </figure>
+      </a>
+      <a class="thumb" href="assets/press/widget-quick@3x.png" aria-label="Adding the Cambio quick amounts widget — open full size">
+        <figure>
+          <div class="device device-sm"><div class="device-screen"><img src="assets/screenshots/widget-quick.jpg" alt="Adding the Cambio quick amounts widget" loading="lazy"></div></div>
+          <figcaption>Quick amounts widget</figcaption>
+        </figure>
+      </a>
+      <a class="thumb" href="assets/press/homescreen@3x.png" aria-label="Cambio widget installed on the iPhone Home Screen — open full size">
+        <figure>
+          <div class="device device-sm"><div class="device-screen"><img src="assets/screenshots/homescreen.jpg" alt="Cambio widget installed on the iPhone Home Screen" loading="lazy"></div></div>
+          <figcaption>On the Home Screen</figcaption>
+        </figure>
+      </a>
+      <a class="thumb" href="assets/press/share-sheet@3x.png" aria-label="Cambio share sheet extension converting a selected price — open full size">
+        <figure>
+          <div class="device device-sm"><div class="device-screen"><img src="assets/screenshots/share-sheet.jpg" alt="Cambio share sheet extension converting a selected price" loading="lazy"></div></div>
+          <figcaption>Share sheet</figcaption>
+        </figure>
+      </a>
+    </div>
+
+
+    <h2>Video</h2>
+    <p>Short screen recordings, no audio, H.264, 540px wide and ready to embed. Right-click to save, or grab the direct links below.</p>
+
+      <div class="demos">
+      <figure class="demo">
+        <div class="device">
+          <div class="device-screen">
+            <video data-lazy muted loop playsinline preload="none" poster="assets/video/convert-poster.jpg" aria-label="Converting an amount in the Cambio app">
+              <source src="assets/video/convert.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+        <figcaption>
+          <h3>In the app</h3>
+          <p>Type once. Both currencies update live.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="demo">
+        <div class="device">
+          <div class="device-screen">
+            <video data-lazy muted loop playsinline preload="none" poster="assets/video/widgets-poster.jpg" aria-label="Cambio widgets on the iPhone Home Screen">
+              <source src="assets/video/widgets.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+        <figcaption>
+          <h3>On the Home Screen</h3>
+          <p>Two widgets, both kept current.</p>
+        </figcaption>
+      </figure>
+
+      <figure class="demo">
+        <div class="device">
+          <div class="device-screen">
+            <video data-lazy muted loop playsinline preload="none" poster="assets/video/share-poster.jpg" aria-label="Converting a selected price from the iOS share sheet">
+              <source src="assets/video/share.mp4" type="video/mp4">
+            </video>
+          </div>
+        </div>
+        <figcaption>
+          <h3>From the share sheet</h3>
+          <p>Select a price anywhere, tap Share.</p>
+        </figcaption>
+      </figure>
+    </div>
+
+
+
+    <ul>
+      <li><a href="assets/video/convert.mp4">convert.mp4</a> — converting an amount in the app</li>
+      <li><a href="assets/video/widgets.mp4">widgets.mp4</a> — widgets on the Home Screen</li>
+      <li><a href="assets/video/share.mp4">share.mp4</a> — share sheet conversion</li>
+    </ul>
+  </div>
+</main>
+
+<footer class="footer">
+  <div class="shell footer-inner">
+    <span>© 2026 Cambio. Made in Seattle.</span>
+    <nav class="footer-links" aria-label="Footer">
+      <a href="./">Home</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="mailto:hello@example.com">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
